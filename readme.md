@@ -6,6 +6,6 @@
 
 ## Download & Builds
 
-* **Floppy Image (Root):** [vibro-floppy.img](./vibro-floppy.img)
-* **ISO Release:** Released on **29-11-2026**
+* **Floppy Image (Root):** [vibro-floppy.img](./vibro-floppy.img?raw=1)
+* **ISO Release:** Released on **29-11-2026 and it boot fast**
 
